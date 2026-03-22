@@ -1,0 +1,27 @@
+/* src/components/Footer/Footer.css */
+.app-footer {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+}
+
+.fab-button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #61dafb;
+    color: #282c34;
+    font-size: 2rem;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s ease;
+}
+
+.fab-button:hover {
+    transform: scale(1.1);
+    background-color: #4fa8c7;
+}
